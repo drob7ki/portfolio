@@ -42,4 +42,4 @@ Confira também se todas as tecnologias listadas representam conhecimentos que v
 6. Aguarde a publicação. O GitHub mostrará o endereço do site nessa mesma tela.
 
 ---
-Feito por Júlia Leme 💜
+Feito por Júlia 💜
