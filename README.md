@@ -1,4 +1,4 @@
-# Portfólio — Júlia Leme
+# Portfólio — Júlia
 
 Portfólio pessoal desenvolvido com **HTML, CSS e JavaScript**, em uma página única com navegação por rolagem.
 
