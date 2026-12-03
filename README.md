@@ -1,6 +1,7 @@
 # Portfólio — Júlia
 
 Portfólio pessoal desenvolvido com **HTML, CSS e JavaScript**, em uma página única com navegação por rolagem.
+https://drob7ki.github.io/portfolio/
 
 ## ✨ Seções
 - Início e apresentação
